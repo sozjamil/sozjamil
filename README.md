@@ -87,8 +87,8 @@ Also: [Wiki Encyclopedia](https://github.com/sozjamil/Wikipedia-Website) (Markdo
 ### GitHub stats
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=sozjamil&show_icons=true&theme=transparent&hide_border=true&hide_rank=true" alt="GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sozjamil&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=sozjamil&show_icons=true&theme=default&hide_rank=true" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sozjamil&layout=compact&theme=default&exclude_repo=Copilotagent_test_env_privatebot" alt="Top Languages" />
 </div>
 
 ---
