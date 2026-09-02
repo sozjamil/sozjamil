@@ -9,7 +9,6 @@
 <p align="center">
   <a href="https://sozjamil.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-4A8BDF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/soz-j-anwer/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://sozjamil.pages.dev/Soz-Jamil-Resume.pdf"><img src="https://img.shields.io/badge/Resume-181717?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
   <a href="https://cs50.harvard.edu/certificates/9525c5e8-8479-4d63-b916-40976038dbfd"><img src="https://img.shields.io/badge/Harvard-CS50W-A51C30?style=for-the-badge" alt="Harvard CS50W" /></a>
 </p>
 
@@ -97,4 +96,4 @@ Also: [Commerce Auctions](https://github.com/sozjamil/E-commerce-Website) · [Wi
 
 ### Let's connect
 
-[Portfolio](https://sozjamil.pages.dev/) · [Resume](https://sozjamil.pages.dev/Soz-Jamil-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/soz-j-anwer/) · [CodeSpace](https://www.linkedin.com/company/codespace-iraq/)
+[Portfolio](https://sozjamil.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/soz-j-anwer/) · [CodeSpace](https://www.linkedin.com/company/codespace-iraq/)
